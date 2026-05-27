@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Administrador</title>
+
+<link rel="stylesheet"
+href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<h2>SportCampus Admin</h2>
+</div>
+
+<ul class="menu">
+
+ <li>
+     <a href="home.html">
+      Inicio
+    </a>
+ </li>
+
+ <li>
+     <a href="programacion.html">
+Programación
+     </a>
+ </li>
+
+ <li>
+
+     <a href="#"
+      onclick="cerrarSesion()">
+
+      Cerrar sesión
+
+    </a>
+
+ </li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="titulo-torneo">
+
+<h1>
+Panel Administrador
+</h1>
+
+<p>
+Gestiona torneos,
+programación e inscritos.
+</p>
+
+</section>
+
+<section class="admin-container">
+
+<!-- INSCRITOS -->
+
+<div class="admin-card">
+
+<h2>
+Ver Inscritos
+</h2>
+
+<button
+onclick="mostrarInscritos()">
+
+Ver estudiantes inscritos
+
+</button>
+
+<div id="listaInscritos">
+
+</div>
+
+</div>
+
+<!-- AGREGAR PARTIDOS -->
+
+<div class="admin-card">
+
+<h2>
+Agregar Partido
+</h2>
+
+<input
+type="text"
+id="torneo"
+placeholder="Torneo">
+
+<input
+type="text"
+id="equipos"
+placeholder=
+"Ej: Ingeniería vs Derecho">
+
+<input
+type="text"
+id="cancha"
+placeholder="Cancha">
+
+<input
+type="text"
+id="dia"
+placeholder="Día">
+
+<input
+type="text"
+id="hora"
+placeholder="Hora">
+
+<button
+onclick="agregarPartido()">
+
+Agregar Partido
+
+</button>
+
+</div>
+
+</section>
+
+<script src="admin.js"></script>
+
+<script>
+
+let rol =
+localStorage.getItem(
+"rol"
+);
+
+if(rol !== "admin"){
+
+alert(
+"No tienes acceso"
+);
+
+window.location.href =
+"index.html";
+
+}
+
+</script>
+
+<script src="logout.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>SportCampus</title>
+
+    <link rel="stylesheet"
+    href="style.css">
+</head>
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>SportCampus</h2>
+        </div>
+
+        <ul class="menu">
+            <li>
+                <a href="home.html">
+                    Inicio
+                </a>
+            </li>
+
+            <li>
+                <a href="torneos.html">
+                    Torneos
+                </a>
+            </li>
+            <li>
+                <a href="mis-torneos.html">
+
+                    Mis Torneos
+
+                </a>
+            </li>
+            <li>
+                 <a href="resultados.html">
+
+                    Resultados
+
+                </a>
+            </li>
+            <li>
+
+                 <a href="#"
+                  onclick="cerrarSesion()">
+
+                    Cerrar sesión
+
+                 </a>
+
+            </li>
+            
+
+            <li>
+                <a href="programacion.html">
+                    Programación
+                    </a>
+            </li>
+
+            <li>
+                <a href="#contacto">
+                    Contacto
+                </a>
+            </li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>
+            Bienvenido a SportCampus
+        </h1>
+
+        <p>
+            Participa en torneos
+            universitarios, revisa
+            programación de partidos
+            e inscríbete fácilmente.
+        </p>
+
+        <a href="torneos.html">
+            <button>
+                Ver Torneos
+            </button>
+        </a>
+
+    </div>
+
+</section>
+
+<section class="deportes">
+
+    <h2>
+        Deportes Disponibles
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            ⚽ Fútbol
+        </div>
+
+        <div class="card">
+            🥅 Microfútbol
+        </div>
+
+        <div class="card">
+            🏀 Baloncesto
+        </div>
+
+        <div class="card">
+            🏐 Voleibol
+        </div>
+
+        <div class="card">
+            🏓 Ping Pong
+        </div>
+
+        <div class="card">
+            🏃 Carreras
+        </div>
+
+    </div>
+
+</section>
+
+<section
+id="contacto"
+class="contacto">
+
+    <h2>Contáctanos</h2>
+
+    <div class="redes">
+
+        <a
+        href="https://wa.me/573123494282"
+        target="_blank">
+
+        WhatsApp
+
+        </a>
+
+        <a
+href="https://instagram.com"
+target="_blank">
+
+Instagram
+
+</a>
+
+<a
+href="https://facebook.com"
+target="_blank">
+
+Facebook
+
+</a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 SportCampus
+    </p>
+
+</footer>
+
+<script>
+
+let rol =
+localStorage.getItem(
+"rol"
+);
+
+if(!rol){
+
+window.location.href =
+"index.html";
+
+}
+
+</script>
+
+<script src="logout.js"></script>
+</body>
+</html>
